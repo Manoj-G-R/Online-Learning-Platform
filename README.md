@@ -1,2 +1,2 @@
-# Online-Learning-Platform
-Online Learning Platform
+# online-learning-platform
+online learning platform
